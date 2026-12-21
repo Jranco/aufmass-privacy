@@ -7,9 +7,7 @@ Stand: Dezember 2026
 ## Verantwortlicher
 
 Thomas Segkoulis
-[Straße und Hausnummer]
-[PLZ Ort], Deutschland
-E-Mail: [deine@email.de]
+E-Mail: aufmass-generator@hotmail.com
 
 ## Kurz gesagt
 
@@ -57,9 +55,7 @@ Last updated: December 2026
 ## Controller
 
 Thomas Segkoulis
-[Street and number]
-[Postcode City], Germany
-Email: [your@email.com]
+Email: aufmass-generator@hotmail.com
 
 ## In short
 
