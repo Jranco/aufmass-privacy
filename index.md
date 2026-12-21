@@ -15,16 +15,13 @@ AufmassGenerator erhebt keine personenbezogenen Daten. Alle Daten, die du in der
 
 ## Welche Daten die App verarbeitet
 
-- **Aufträge und Aufmaße:** Auftraggeber, Baustelle, Art der Arbeit, Positionen und Maße speicherst du ausschließlich lokal auf deinem Gerät. Wir haben darauf keinen Zugriff.
+- **Aufträge und Aufmaße:** Auftraggeber, Baustelle, Art der Arbeit, Positionen und Maße speicherst du ausschließlich lokal auf deinem Gerät. Wir haben darauf keinen Zugriff. Wenn du iCloud-Backup oder Backups auf deinem Computer nutzt, sind diese Daten Teil deines Geräte-Backups; dafür gelten die Bedingungen von Apple.
 - **Firmenlogo:** Wenn du ein Logo hinzufügst, wird es lokal auf deinem Gerät gespeichert und nur in deinen PDF-Dokumenten verwendet.
 - **PDF-Dokumente:** Die App erstellt PDFs auf deinem Gerät. Nur wenn du ein PDF selbst teilst (z. B. per E-Mail oder „Öffnen in …“), wird es an die von dir gewählte App bzw. den gewählten Empfänger übergeben. Dafür gelten die Datenschutzbestimmungen dieses Dienstes.
 
 ## Berechtigungen
 
-- **Kamera:** nur, um ein Foto deines Firmenlogos aufzunehmen.
-- **Fotos:** nur, um ein vorhandenes Bild als Firmenlogo auszuwählen.
-
-Du kannst beide Berechtigungen jederzeit in den iOS-Einstellungen widerrufen.
+- **Fotos:** Du wählst dein Firmenlogo über die iOS-Fotoauswahl aus. Die App erhält nur das eine Bild, das du auswählst, und keinen Zugriff auf deine übrige Mediathek.
 
 ## Weitergabe an Dritte
 
@@ -63,16 +60,13 @@ AufmassGenerator does not collect any personal data. Everything you enter in the
 
 ## Data the app processes
 
-- **Jobs and measurements:** clients, sites, type of work, positions and measurements are stored only locally on your device. We have no access to them.
+- **Jobs and measurements:** clients, sites, type of work, positions and measurements are stored only locally on your device. We have no access to them. If you use iCloud Backup or back up to your computer, this data is part of your device backup, which is covered by Apple's terms.
 - **Company logo:** if you add a logo, it is stored locally on your device and used only in your PDF documents.
 - **PDF documents:** the app creates PDFs on your device. Only when you share a PDF yourself (e.g. by email or "Open in…") is it passed to the app or recipient you choose. That service's privacy policy then applies.
 
 ## Permissions
 
-- **Camera:** only to take a photo of your company logo.
-- **Photos:** only to pick an existing image as your company logo.
-
-You can revoke both permissions at any time in iOS Settings.
+- **Photos:** you pick your company logo with the iOS photo picker. The app only receives the one image you select and has no access to the rest of your library.
 
 ## Sharing with third parties
 
